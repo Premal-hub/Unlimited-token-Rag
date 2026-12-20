@@ -1,0 +1,34 @@
+NovaTech Solutions - Products and Solutions
+
+NovaTech Solutions provides comprehensive solutions focused on software development, digital transformation, and specialized industry applications. In addition to custom services, they have developed distinct product offerings.
+
+Key Products:
+
+1. HRJEE
+A cloud-based human resources software platform designed for comprehensive employee management. HRJEE facilitates payroll processing, leave and attendance management, address changes, and other administrative tasks natively. It features a mobile app for real-time remote attendance tracking, geo-fencing, and automated payroll integration, making it ideal for modern, distributed workforces.
+
+2. Healthonova
+A specialized product focusing on the healthcare sector. Healthonova acts as an enabler for health tech ecosystems, facilitating operations and management in medical environments, integrating data tracking and patient management features.
+
+3. X-NovaTech Instant Hot Water Systems
+A distinct hardware and consumer product line offering high-quality instant hot water systems for both residential and commercial use. These systems emphasize safety, durability, and energy efficiency, showcasing NovaTech's diverse engineering capabilities beyond purely digital software.
+
+Industry-Specific Solutions:
+
+1. Retail & Marketplace Solutions
+Custom digital solutions covering various aspects of the retail ecosystem. Capabilities include:
+- Retail Management Systems & Custom ERP
+- E-Commerce & Marketplace Platforms
+- Inventory & Stock Management (Multi-Store Inventory Control)
+- Order Tracking, Fulfillment, & Supply Chain Integration
+- Vendor, Seller, and Product Catalog Management
+- Billing, Invoicing & POS (Point of Sale) Systems
+- Promotions & Campaign Management
+- Returns & Refund Automation
+- Retail CRM Solutions
+- Payment & Shipping Integrations
+- Retail & Marketplace Mobile Apps
+- Deep Sales Analytics & Reporting
+
+2. Media & Entertainment Solutions
+Enterprise business solutions specifically tailored to the unique requirements of the media and publishing industries. These solutions include personal dashboards for creators, catalogue managers for content distribution, advanced business performance tracking, and secure payment and royalty management portals.

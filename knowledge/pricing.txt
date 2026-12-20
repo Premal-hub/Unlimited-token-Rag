@@ -1,0 +1,25 @@
+NovaTech Solutions - Pricing and Engagement Models
+
+At NovaTech Solutions, we understand that every digital transformation journey is unique. Therefore, we do not adhere to a rigid, one-size-fits-all pricing structure. Our pricing is highly customized based on the specific requirements, complexity, and scale of your digital engineering project.
+
+Engagement Models We Offer:
+
+1. Fixed Price Model
+Ideal for projects with well-defined scopes, clear deliverables, and strict timelines. We provide a comprehensive quote after a thorough architecture audit and requirement gathering phase. This model is perfect for MVP development or structured digital marketing campaigns.
+
+2. Time and Materials (T&M)
+Best suited for agile projects where requirements are expected to evolve during the software development lifecycle. You pay for the actual time and resources spent on the project. This model allows for maximum flexibility, enabling you to pivot features and priorities dynamically.
+
+3. Dedicated Product Pods / Dedicated Team Augmentation
+For long-term product engineering and SaaS scaling, we provide outcome-owned remote teams. You hire a dedicated group of our architect-minded engineers, designers, and QA specialists who work exclusively on your product under your direction, functioning as an extension of your own workforce. Pricing is typically determined by a monthly retainer based on the team's size and seniority.
+
+4. Technology Consulting & Architecture Audits
+We offer standalone technology consulting services, risk assessments, and execution roadmap planning, usually billed on a per-consultation or hourly basis.
+
+Custom Scoping:
+To obtain an accurate estimate for your custom software, AI automation implementation, or cloud migration project, please contact our sales team. Our process involves:
+- Initial Discovery Call
+- Architecture & Technical Feasibility Audit
+- Presentation of the Execution Roadmap and Pricing Proposal
+
+Contact sales@novatechsolutions.com for a personalized quote.

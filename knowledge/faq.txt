@@ -1,0 +1,28 @@
+NovaTech Solutions - Frequently Asked Questions (FAQ)
+
+Q: What does NovaTech Solutions do?
+A: NovaTech Solutions is a digital engineering and software development company. We specialize in digital transformation, AI automation, custom web and mobile app development, legacy modernization, and blockchain solutions for businesses ranging from startups to large enterprises.
+
+Q: Where is NovaTech Solutions located?
+A: Our global development headquarters is located in Noida, Uttar Pradesh, India. We also have physical offices and remote footprints in the USA (Boston), Spain (Madrid), Netherlands (Rotterdam), Saudi Arabia (Riyadh), and Germany.
+
+Q: What industries do you serve?
+A: We provide tailored technology solutions across multiple sectors including Healthcare & Healthtech, Retail & E-commerce, Fintech, Manufacturing, Energy, Education, Real Estate, Logistics, and Media & Entertainment.
+
+Q: Do you offer AI and Machine Learning services?
+A: Yes, we provide production-ready AI systems including intelligent chatbots, predictive analytics, machine learning pipeline deployment, and data engineering to modernize workflows.
+
+Q: What is HRJEE?
+A: HRJEE is our proprietary cloud-based human resources software platform. It helps organizations streamline payroll processing, employee attendance (with geo-fencing), leave management, and other vital administrative tasks.
+
+Q: Can NovaTech Solutions help migrate legacy systems to the cloud?
+A: Absolutely. Our Cloud, Security & Compliance service specializes in enterprise-ready cloud infrastructure setups. We partner with Azure, AWS, and Google Cloud to securely migrate and modernize legacy applications.
+
+Q: Do you provide dedicated developers or team augmentation?
+A: Yes, we offer outcome-owned remote teams and dedicated product pods. You can hire our architect-minded engineers to manage development sprints and predictably deliver your software roadmap.
+
+Q: What are your working models?
+A: We are flexible and offer various engagement models depending on client needs, including fixed-price projects for well-defined scopes, time and materials (T&M) for evolving requirements, and dedicated remote teams.
+
+Q: How can I request a quote or start a project?
+A: You can reach out to our sales team directly at sales@novatechsolutions.com or contact us via our US line at +1 347 580 8770 or our Indian HQ at +91 120 444 5440. We usually start with a technology consulting and architecture audit session.
